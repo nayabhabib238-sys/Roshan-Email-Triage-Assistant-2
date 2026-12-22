@@ -14,7 +14,11 @@ All other emails are auto-assigned.
 ## Summary
 
 <!-- summary start -->
-Run `python scripts/classify_emails.py` to fill this in.
+Total emails: 66
+
+Auto-assigned: 60
+
+Flagged for review: 6
 <!-- summary end -->
 
 ## How to run

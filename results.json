@@ -1,0 +1,464 @@
+[
+  {
+    "email": "Email loan-1\nI want to apply for a loan of Rs 5000 for my shop.",
+    "queue": "loan application",
+    "summary": "Customer wants to apply for a Rs 5000 shop loan.",
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-2\nHow can I apply for a business loan of Rs 6500?",
+    "queue": "loan application",
+    "summary": "Customer asks how to apply for a Rs 6500 business loan.",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-3\nPlease send me the loan form. I need Rs 8000 for farming.",
+    "queue": "loan application",
+    "summary": "Request for loan form for Rs 8000 for farming",
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-4\nI want to apply for a loan of Rs 9500 for my shop.",
+    "queue": "loan application",
+    "summary": "Customer wants to apply for a Rs 9500 shop loan.",
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-5\nHow can I apply for a business loan of Rs 11000?",
+    "queue": "loan application",
+    "summary": "Customer asks how to apply for a business loan of Rs 11000",
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-6\nPlease send me the loan form. I need Rs 12500 for farming.",
+    "queue": "loan application",
+    "summary": "Customer requests loan form for Rs 12500 for farming",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-7\nI want to apply for a loan of Rs 14000 for my shop.",
+    "queue": "loan application",
+    "summary": "Customer wants to apply for a Rs 14,000 shop loan.",
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-8\nHow can I apply for a business loan of Rs 15500?",
+    "queue": "loan application",
+    "summary": "Customer asks how to apply for a business loan of Rs 15500",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-9\nPlease send me the loan form. I need Rs 17000 for farming.",
+    "queue": "loan application",
+    "summary": "Request for loan form for Rs 17000 for farming",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-10\nI want to apply for a loan of Rs 18500 for my shop.",
+    "queue": "loan application",
+    "summary": "Customer wants to apply for a Rs 18500 shop loan.",
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-11\nHow can I apply for a business loan of Rs 20000?",
+    "queue": "loan application",
+    "summary": "Customer asks how to apply for a Rs 20000 business loan",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-12\nPlease send me the loan form. I need Rs 21500 for farming.",
+    "queue": "loan application",
+    "summary": "Request for loan form for Rs 21500 for farming",
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-13\nI want to apply for a loan of Rs 23000 for my shop.",
+    "queue": "loan application",
+    "summary": "Customer wants to apply for a Rs 23,000 shop loan.",
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-14\nHow can I apply for a business loan of Rs 24500?",
+    "queue": "loan application",
+    "summary": "Customer asks how to apply for a business loan of Rs 24500",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email loan-15\nPlease send me the loan form. I need Rs 26000 for farming.",
+    "queue": "loan application",
+    "summary": "Request for loan form for Rs 26000 for farming",
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-1\nI paid my installment of Rs 5000. Please confirm.",
+    "queue": "repayment",
+    "summary": "Customer confirms payment of Rs 5000 installment and requests confirmation.",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-2\nWhat is the due date of my Rs 6500 installment?",
+    "queue": "repayment",
+    "summary": "Customer asks for due date of Rs 6500 installment",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-3\nCan I pay my Rs 8000 installment next week?",
+    "queue": "repayment",
+    "summary": "Customer asks to postpone Rs 8000 installment to next week",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-4\nI paid my installment of Rs 9500. Please confirm.",
+    "queue": "repayment",
+    "summary": "Customer confirms payment of an installment of Rs 9500 and requests confirmation.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-5\nWhat is the due date of my Rs 11000 installment?",
+    "queue": "repayment",
+    "summary": "Customer asks for due date of Rs 11000 installment",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-6\nCan I pay my Rs 12500 installment next week?",
+    "queue": "repayment",
+    "summary": "Customer asks if they can pay Rs 12500 installment next week",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-7\nI paid my installment of Rs 14000. Please confirm.",
+    "queue": "repayment",
+    "summary": "Customer confirms payment of installment and requests confirmation.",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-8\nWhat is the due date of my Rs 15500 installment?",
+    "queue": "repayment",
+    "summary": "Customer asks for due date of Rs 15500 installment",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-9\nCan I pay my Rs 17000 installment next week?",
+    "queue": "repayment",
+    "summary": "Customer asks to postpone Rs 17000 installment payment to next week",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-10\nI paid my installment of Rs 18500. Please confirm.",
+    "queue": "repayment",
+    "summary": "Customer confirms payment of installment and requests confirmation.",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-11\nWhat is the due date of my Rs 20000 installment?",
+    "queue": "repayment",
+    "summary": "Customer asks for the due date of a Rs 20,000 installment.",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-12\nCan I pay my Rs 21500 installment next week?",
+    "queue": "repayment",
+    "summary": "Customer asks to postpone Rs 21500 installment payment to next week",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-13\nI paid my installment of Rs 23000. Please confirm.",
+    "queue": "repayment",
+    "summary": "Customer confirms payment of an installment of Rs 23000 and requests confirmation.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-14\nWhat is the due date of my Rs 24500 installment?",
+    "queue": "repayment",
+    "summary": "Customer asks for due date of Rs 24500 installment",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email pay-15\nCan I pay my Rs 26000 installment next week?",
+    "queue": "repayment",
+    "summary": "Customer asks to postpone Rs 26000 installment payment to next week",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-1\nRs 5000 was deducted twice and nobody is helping me.",
+    "queue": "complaint",
+    "summary": "Customer reports a duplicate Rs 5000 deduction and lack of assistance.",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-2\nYour staff was rude when I visited about my Rs 6500 account.",
+    "queue": "complaint",
+    "summary": "Customer complains about rude staff during a visit regarding a Rs 6500 account.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-3\nI have waited weeks for my Rs 8000 receipt. This is very bad.",
+    "queue": "complaint",
+    "summary": "Customer complains about not receiving an Rs 8000 receipt after weeks of waiting.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-4\nRs 9500 was deducted twice and nobody is helping me.",
+    "queue": "complaint",
+    "summary": "Customer reports a duplicate Rs 9500 deduction and lack of assistance.",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-5\nYour staff was rude when I visited about my Rs 11000 account.",
+    "queue": "complaint",
+    "summary": "Staff was rude during a visit about a Rs 11000 account.",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-6\nI have waited weeks for my Rs 12500 receipt. This is very bad.",
+    "queue": "complaint",
+    "summary": "Customer complains about not receiving a Rs 12500 receipt after weeks of waiting.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-7\nRs 14000 was deducted twice and nobody is helping me.",
+    "queue": "complaint",
+    "summary": "Customer reports a duplicate deduction of Rs 14000 and lack of assistance.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-8\nYour staff was rude when I visited about my Rs 15500 account.",
+    "queue": "complaint",
+    "summary": "Customer complains about rude staff regarding Rs 15500 account",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-9\nI have waited weeks for my Rs 17000 receipt. This is very bad.",
+    "queue": "complaint",
+    "summary": "Customer complains about not receiving a Rs 17000 receipt after weeks of waiting.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-10\nRs 18500 was deducted twice and nobody is helping me.",
+    "queue": "complaint",
+    "summary": "Customer reports a duplicate deduction of Rs 18500 and lack of assistance",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-11\nYour staff was rude when I visited about my Rs 20000 account.",
+    "queue": "complaint",
+    "summary": "Customer complains about rude staff during a visit regarding a Rs 20000 account.",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-12\nI have waited weeks for my Rs 21500 receipt. This is very bad.",
+    "queue": "complaint",
+    "summary": "Customer complains about not receiving a Rs 21500 receipt after weeks of waiting.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-13\nRs 23000 was deducted twice and nobody is helping me.",
+    "queue": "complaint",
+    "summary": "Customer reports a duplicate Rs 23000 deduction and lack of assistance.",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-14\nYour staff was rude when I visited about my Rs 24500 account.",
+    "queue": "complaint",
+    "summary": "Staff was rude during a visit about the Rs 24500 account.",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email comp-15\nI have waited weeks for my Rs 26000 receipt. This is very bad.",
+    "queue": "complaint",
+    "summary": "Customer complains about not receiving a Rs 26000 receipt after weeks of waiting.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-1\nWhat are your office timings near branch 5000?",
+    "queue": "general",
+    "summary": "Customer asks for office timings near branch 5000",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-2\nWhere is your branch? My area code is 6500.",
+    "queue": "general",
+    "summary": "Customer asks for branch location based on area code 6500.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-3\nDo you open on Saturday? Ref 8000.",
+    "queue": "general",
+    "summary": "Customer asks if the office is open on Saturday (reference 8000).",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-4\nWhat are your office timings near branch 9500?",
+    "queue": "general",
+    "summary": "Customer asks for office timings at branch 9500",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-5\nWhere is your branch? My area code is 11000.",
+    "queue": "general",
+    "summary": "Customer asks for branch location based on area code 11000",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-6\nDo you open on Saturday? Ref 12500.",
+    "queue": "general",
+    "summary": "Customer asks if the office is open on Saturday, referencing Ref 12500",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-7\nWhat are your office timings near branch 14000?",
+    "queue": "general",
+    "summary": "Customer asks for office timings near branch 14000",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-8\nWhere is your branch? My area code is 15500.",
+    "queue": "general",
+    "summary": "Customer asks for branch location based on area code 15500.",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-9\nDo you open on Saturday? Ref 17000.",
+    "queue": "general",
+    "summary": "Customer asks about Saturday opening hours",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-10\nWhat are your office timings near branch 18500?",
+    "queue": "general",
+    "summary": "Inquiry about office timings for branch 18500",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-11\nWhere is your branch? My area code is 20000.",
+    "queue": "general",
+    "summary": "Customer asks for branch location based on area code",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-12\nDo you open on Saturday? Ref 21500.",
+    "queue": "general",
+    "summary": "Customer asks if the office is open on Saturday.",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-13\nWhat are your office timings near branch 23000?",
+    "queue": "general",
+    "summary": "Customer asks for office timings at branch 23000",
+    "confidence": 0.97,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-14\nWhere is your branch? My area code is 24500.",
+    "queue": "general",
+    "summary": "Customer asks for branch location based on area code 24500.",
+    "confidence": 0.96,
+    "needs_review": false
+  },
+  {
+    "email": "Email gen-15\nDo you open on Saturday? Ref 26000.",
+    "queue": "general",
+    "summary": "Customer asks about Saturday opening hours",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  {
+    "email": "Help\nPlease do something about my matter.",
+    "queue": "general",
+    "summary": "UNSURE: Vague request lacking details.",
+    "confidence": 0.5,
+    "needs_review": true
+  },
+  {
+    "email": "Loan\nAbout the loan. Call me.",
+    "queue": "loan application",
+    "summary": "UNSURE: The email mentions a loan and requests a call, but it is unclear if it is a loan application or a general inquiry.",
+    "confidence": 0.6,
+    "needs_review": true
+  },
+  {
+    "email": "Problem\nI paid my installment but your staff was rude and I also want a new loan.",
+    "queue": "complaint",
+    "summary": "UNSURE: The email contains both a complaint about staff and a request for a new loan.",
+    "confidence": 0.6,
+    "needs_review": true
+  },
+  {
+    "email": "Question\nIs it done yet?",
+    "queue": "general",
+    "summary": "UNSURE: The email is vague and could refer to any topic",
+    "confidence": 0.6,
+    "needs_review": true
+  },
+  {
+    "email": "Payment and complaint\nMoney was deducted twice. Also can you increase my loan amount?",
+    "queue": "general",
+    "summary": "UNSURE: Customer reports a double deduction and also requests a loan increase, covering both complaint and loan application topics.",
+    "confidence": 0.6,
+    "needs_review": true
+  },
+  {
+    "email": "Salam\nI came yesterday. Same issue as before.",
+    "queue": "complaint",
+    "summary": "UNSURE: Customer mentions a recurring issue, likely a complaint",
+    "confidence": 0.6,
+    "needs_review": true
+  }
+]
