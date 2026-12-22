@@ -1,0 +1,242 @@
+[
+  {
+    "subject": "Email loan-1",
+    "body": "I want to apply for a loan of Rs 5000 for my shop."
+  },
+  {
+    "subject": "Email loan-2",
+    "body": "How can I apply for a business loan of Rs 6500?"
+  },
+  {
+    "subject": "Email loan-3",
+    "body": "Please send me the loan form. I need Rs 8000 for farming."
+  },
+  {
+    "subject": "Email loan-4",
+    "body": "I want to apply for a loan of Rs 9500 for my shop."
+  },
+  {
+    "subject": "Email loan-5",
+    "body": "How can I apply for a business loan of Rs 11000?"
+  },
+  {
+    "subject": "Email loan-6",
+    "body": "Please send me the loan form. I need Rs 12500 for farming."
+  },
+  {
+    "subject": "Email loan-7",
+    "body": "I want to apply for a loan of Rs 14000 for my shop."
+  },
+  {
+    "subject": "Email loan-8",
+    "body": "How can I apply for a business loan of Rs 15500?"
+  },
+  {
+    "subject": "Email loan-9",
+    "body": "Please send me the loan form. I need Rs 17000 for farming."
+  },
+  {
+    "subject": "Email loan-10",
+    "body": "I want to apply for a loan of Rs 18500 for my shop."
+  },
+  {
+    "subject": "Email loan-11",
+    "body": "How can I apply for a business loan of Rs 20000?"
+  },
+  {
+    "subject": "Email loan-12",
+    "body": "Please send me the loan form. I need Rs 21500 for farming."
+  },
+  {
+    "subject": "Email loan-13",
+    "body": "I want to apply for a loan of Rs 23000 for my shop."
+  },
+  {
+    "subject": "Email loan-14",
+    "body": "How can I apply for a business loan of Rs 24500?"
+  },
+  {
+    "subject": "Email loan-15",
+    "body": "Please send me the loan form. I need Rs 26000 for farming."
+  },
+  {
+    "subject": "Email pay-1",
+    "body": "I paid my installment of Rs 5000. Please confirm."
+  },
+  {
+    "subject": "Email pay-2",
+    "body": "What is the due date of my Rs 6500 installment?"
+  },
+  {
+    "subject": "Email pay-3",
+    "body": "Can I pay my Rs 8000 installment next week?"
+  },
+  {
+    "subject": "Email pay-4",
+    "body": "I paid my installment of Rs 9500. Please confirm."
+  },
+  {
+    "subject": "Email pay-5",
+    "body": "What is the due date of my Rs 11000 installment?"
+  },
+  {
+    "subject": "Email pay-6",
+    "body": "Can I pay my Rs 12500 installment next week?"
+  },
+  {
+    "subject": "Email pay-7",
+    "body": "I paid my installment of Rs 14000. Please confirm."
+  },
+  {
+    "subject": "Email pay-8",
+    "body": "What is the due date of my Rs 15500 installment?"
+  },
+  {
+    "subject": "Email pay-9",
+    "body": "Can I pay my Rs 17000 installment next week?"
+  },
+  {
+    "subject": "Email pay-10",
+    "body": "I paid my installment of Rs 18500. Please confirm."
+  },
+  {
+    "subject": "Email pay-11",
+    "body": "What is the due date of my Rs 20000 installment?"
+  },
+  {
+    "subject": "Email pay-12",
+    "body": "Can I pay my Rs 21500 installment next week?"
+  },
+  {
+    "subject": "Email pay-13",
+    "body": "I paid my installment of Rs 23000. Please confirm."
+  },
+  {
+    "subject": "Email pay-14",
+    "body": "What is the due date of my Rs 24500 installment?"
+  },
+  {
+    "subject": "Email pay-15",
+    "body": "Can I pay my Rs 26000 installment next week?"
+  },
+  {
+    "subject": "Email comp-1",
+    "body": "Rs 5000 was deducted twice and nobody is helping me."
+  },
+  {
+    "subject": "Email comp-2",
+    "body": "Your staff was rude when I visited about my Rs 6500 account."
+  },
+  {
+    "subject": "Email comp-3",
+    "body": "I have waited weeks for my Rs 8000 receipt. This is very bad."
+  },
+  {
+    "subject": "Email comp-4",
+    "body": "Rs 9500 was deducted twice and nobody is helping me."
+  },
+  {
+    "subject": "Email comp-5",
+    "body": "Your staff was rude when I visited about my Rs 11000 account."
+  },
+  {
+    "subject": "Email comp-6",
+    "body": "I have waited weeks for my Rs 12500 receipt. This is very bad."
+  },
+  {
+    "subject": "Email comp-7",
+    "body": "Rs 14000 was deducted twice and nobody is helping me."
+  },
+  {
+    "subject": "Email comp-8",
+    "body": "Your staff was rude when I visited about my Rs 15500 account."
+  },
+  {
+    "subject": "Email comp-9",
+    "body": "I have waited weeks for my Rs 17000 receipt. This is very bad."
+  },
+  {
+    "subject": "Email comp-10",
+    "body": "Rs 18500 was deducted twice and nobody is helping me."
+  },
+  {
+    "subject": "Email comp-11",
+    "body": "Your staff was rude when I visited about my Rs 20000 account."
+  },
+  {
+    "subject": "Email comp-12",
+    "body": "I have waited weeks for my Rs 21500 receipt. This is very bad."
+  },
+  {
+    "subject": "Email comp-13",
+    "body": "Rs 23000 was deducted twice and nobody is helping me."
+  },
+  {
+    "subject": "Email comp-14",
+    "body": "Your staff was rude when I visited about my Rs 24500 account."
+  },
+  {
+    "subject": "Email comp-15",
+    "body": "I have waited weeks for my Rs 26000 receipt. This is very bad."
+  },
+  {
+    "subject": "Email gen-1",
+    "body": "What are your office timings near branch 5000?"
+  },
+  {
+    "subject": "Email gen-2",
+    "body": "Where is your branch? My area code is 6500."
+  },
+  {
+    "subject": "Email gen-3",
+    "body": "Do you open on Saturday? Ref 8000."
+  },
+  {
+    "subject": "Email gen-4",
+    "body": "What are your office timings near branch 9500?"
+  },
+  {
+    "subject": "Email gen-5",
+    "body": "Where is your branch? My area code is 11000."
+  },
+  {
+    "subject": "Email gen-6",
+    "body": "Do you open on Saturday? Ref 12500."
+  },
+  {
+    "subject": "Email gen-7",
+    "body": "What are your office timings near branch 14000?"
+  },
+  {
+    "subject": "Email gen-8",
+    "body": "Where is your branch? My area code is 15500."
+  },
+  {
+    "subject": "Email gen-9",
+    "body": "Do you open on Saturday? Ref 17000."
+  },
+  {
+    "subject": "Email gen-10",
+    "body": "What are your office timings near branch 18500?"
+  },
+  {
+    "subject": "Email gen-11",
+    "body": "Where is your branch? My area code is 20000."
+  },
+  {
+    "subject": "Email gen-12",
+    "body": "Do you open on Saturday? Ref 21500."
+  },
+  {
+    "subject": "Email gen-13",
+    "body": "What are your office timings near branch 23000?"
+  },
+  {
+    "subject": "Email gen-14",
+    "body": "Where is your branch? My area code is 24500."
+  },
+  {
+    "subject": "Email gen-15",
+    "body": "Do you open on Saturday? Ref 26000."
+  }
+]
