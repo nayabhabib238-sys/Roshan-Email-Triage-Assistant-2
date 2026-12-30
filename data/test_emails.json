@@ -7,15 +7,18 @@
   {
     "subject": "Test 02",
     "body": "I paid my installment yesterday but my account still shows it as due.",
-    "label": repayment,
+    "label": repayment      "label": "repayment"
+    ,
   },
   {
     "subject": "Test 03",
     "body": "Your branch staff spoke to me very rudely today. This is not acceptable.",
-    "label": "complaint,"
+    "label": "complaint,      "label": "complaint"
+    "
   },
   {
-    "subject": "Test 04",
+    "subject": "Test 04",      "label": "general"
+    
     "body": "What are your office timings on Saturday?",
     "label": ", general
     "
