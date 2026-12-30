@@ -66,3 +66,54 @@ python scripts/evaluate.py data/test_emails.json test_results.json
 The first command classifies the 30 test emails and saves the output in `test_results.json`. The second command compares the predicted queues with the labelled answers and calculates accuracy.
 
 All test emails are sample data and do not contain real customer information.
+## Generate Sample Emails
+
+The project includes a Python script to generate 60 unique fictional sample emails across four queues:
+
+- Loan Application
+- Repayment
+- Complaint
+- General
+
+To generate the sample emails, run:
+
+```powershell
+python scripts/generate_emails.py
+```
+
+The generated emails are saved in `data/sample_emails.json`. Each email record contains an ID, email text, and its labelled queue.
+
+All emails are fictional sample data. No real customer information is used.
+
+## Run the Classifier on Windows
+
+First, set your Groq API key in PowerShell:
+
+```powershell
+$env:GROQ_API_KEY="your_api_key_here"
+```
+
+Then run the classifier:
+
+```powershell
+python scripts/classify_emails.py
+```
+
+The classification results are saved in `results.json`.
+
+## Run Tests and Evaluation
+
+To classify the labelled test emails, run:
+
+```powershell
+python scripts/classify_test.py
+```
+
+To evaluate the predictions, run:
+
+```powershell
+python scripts/evaluate.py data/test_emails.json test_results.json
+```
+
+The evaluation checks the predicted queues against the labelled test data.
+
