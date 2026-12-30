@@ -1,7 +1,7 @@
 [
   {"subject": "Test 01", "body": "Assalam o alaikum, I need Rs 20000 to buy a sewing machine. What documents do I need?", "label": "loan"},
-  {"subject": "Test 02", "body": "I paid my installment yesterday but my account still shows it as due.", "label": "repayment"},
-  {"subject": "Test 03", "body": "Your branch staff spoke to me very rudely today. This is not acceptable.", "label": "complaint"},
+  {"subject": "Test 02", "body": "I paid my installment yesterday but my account still shows it as due.", "label": "repayment"},"label": "loan"
+  {"subject": "Test 03", "body": "Your branch staff spoke to me very rudely today. This is not acceptable.", "label": "complaint"},"label": "loan application"
   {"subject": "Test 04", "body": "What are your office timings on Saturday?", "label": "general"},
   {"subject": "Test 05", "body": "Can a woman who works from home get financing from you?", "label": "loan"},
   {"subject": "Test 06", "body": "What is the last date to pay this month's installment?", "label": "repayment"},
@@ -16,7 +16,7 @@
   {"subject": "Test 15", "body": "Nobody answers your helpline. I have been calling for three days.", "label": "complaint"},
   {"subject": "Test 16", "body": "How can I change the phone number on my account?", "label": "general"},
   {"subject": "Test 17", "body": "mujhe dukaan ke liye qarz chahiye, tareeqa bata dein", "label": "loan"},
-  {"subject": "Test 18", "body": "meri qist is mahine late ho jaye gi, kya karun?", "label": "repayment"},
+  {"subject": "Test 18", "body": "meri qist is mahine late"label": "loan" ho jaye gi, kya karun?", "label": "repayment"},
   {"subject": "Test 19", "body": "aap ke agent ne mujh se extra paise maange, yeh ghalat hai", "label": "complaint"},
   {"subject": "Test 20", "body": "kya aap ke yahan job ki vacancy hai?", "label": "general"},
   {"subject": "Test 21", "body": "I want a second loan but I have not finished repaying the first one.", "label": "loan"},
