@@ -2,22 +2,23 @@
   {
     "subject": "Test 01",
     "body": "Assalam o alaikum, I need Rs 20000 to buy a sewing machine. What documents do I need?",
-    "label": ""
+    "label": "loan"
   },
   {
     "subject": "Test 02",
     "body": "I paid my installment yesterday but my account still shows it as due.",
-    "label": ""
+    "label": repayment,
   },
   {
     "subject": "Test 03",
     "body": "Your branch staff spoke to me very rudely today. This is not acceptable.",
-    "label": ""
+    "label": "complaint,"
   },
   {
     "subject": "Test 04",
     "body": "What are your office timings on Saturday?",
-    "label": ""
+    "label": ", general
+    "
   },
   {
     "subject": "Test 05",
