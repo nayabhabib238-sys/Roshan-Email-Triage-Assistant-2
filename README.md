@@ -90,7 +90,16 @@ All emails are fictional sample data. No real customer information is used.
 First, set your Groq API key in PowerShell:
 
 ```powershell
-$env:GROQ_API_KEY="your_api_key_here"
+$env:GROQ_API_KEY="your_api_key_here"## Handover Note
+
+**What it does:** Sorts Roshan Microfinance emails into four queues: loan application, repayment, complaint, general. Each email gets a short summary and a confidence score from 0 to 1.
+
+**How to run:** Run `python scripts/classify_emails.py`. Results are saved in `results.json`. The web page code is in the linked repository above.
+
+**Review flag:** Emails with confidence below 0.75, or marked unsure, are flagged needs_review. A staff member should check them by hand.
+
+**Known limitation:** Emails that mix two topics may still get a high confidence score and not be flagged, so staff should spot-check them.
+
 ```
 
 Then run the classifier:
